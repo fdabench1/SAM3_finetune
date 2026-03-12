@@ -1,0 +1,47 @@
+# VSCode
+.vscode/
+*.code-workspace
+
+# Python 编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env3/
+venv3/
+
+# 日志、数据、缓存
+*.log
+*.pyc
+*.pid
+*.seed
+*.vscode
+*.idea
+*.DS_Store
+
+# 数据集、大文件、权重
+data/
+datasets/
+checkpoints/
+weights/
+runs/
+output/
+tmp/
+temp/
+*.pth
+*.pt
+*.bin
+*.h5
+*.onnx
+*.tar
+*.zip
+*.rar
+*.gz
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
