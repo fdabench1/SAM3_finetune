@@ -1,0 +1,4 @@
+resolution: 1008
+train_batch_size: 1
+max_epochs: 16
+# 在此补充更多基础配置

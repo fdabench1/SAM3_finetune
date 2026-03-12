@@ -1,0 +1,2811 @@
+INFO 2026-03-11 14:28:06,143 train_utils.py: 106: MACHINE SEED: 123
+INFO 2026-03-11 14:28:06,146 train_utils.py: 152: Logging ENV_VARIABLES
+INFO 2026-03-11 14:28:06,146 train_utils.py: 153: BROWSER=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/bin/helpers/browser.sh
+BUNDLED_DEBUGPY_PATH=/home/gongchuanjie/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy
+COLORTERM=truecolor
+CONDA_DEFAULT_ENV=sam3
+CONDA_EXE=/home/gongchuanjie/miniconda3/bin/conda
+CONDA_PREFIX=/home/gongchuanjie/miniconda3/envs/sam3
+CONDA_PREFIX_1=/home/gongchuanjie/miniconda3
+CONDA_PROMPT_MODIFIER=(sam3) 
+CONDA_PYTHON_EXE=/home/gongchuanjie/miniconda3/bin/python
+CONDA_SHLVL=2
+CUDA_MODULE_LOADING=LAZY
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1011/bus
+GIT_ASKPASS=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/extensions/git/dist/askpass.sh
+HOME=/home/gongchuanjie
+HYDRA_FULL_ERROR=1
+LANG=en_US.UTF-8
+LC_ADDRESS=zh_CN.UTF-8
+LC_IDENTIFICATION=zh_CN.UTF-8
+LC_MEASUREMENT=zh_CN.UTF-8
+LC_MONETARY=zh_CN.UTF-8
+LC_NAME=zh_CN.UTF-8
+LC_NUMERIC=zh_CN.UTF-8
+LC_PAPER=zh_CN.UTF-8
+LC_TELEPHONE=zh_CN.UTF-8
+LC_TIME=zh_CN.UTF-8
+LESSCLOSE=/usr/bin/lesspipe %s %s
+LESSOPEN=| /usr/bin/lesspipe %s
+LOCAL_RANK=0
+LOGNAME=gongchuanjie
+LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:
+MASTER_ADDR=localhost
+MASTER_PORT=59135
+MOTD_SHOWN=pam
+OLDPWD=/home/gongchuanjie/work
+PATH=/home/gongchuanjie/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/gongchuanjie/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/bin/remote-cli:/home/gongchuanjie/miniconda3/envs/sam3/bin:/home/gongchuanjie/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/gongchuanjie/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts:/home/gongchuanjie/miniconda3/envs/sam3/lib/python3.12/site-packages/decord
+PWD=/home/gongchuanjie/work/SAM3_reproduce/sam3
+PYDEVD_DISABLE_FILE_VALIDATION=1
+PYTHONSTARTUP=/home/gongchuanjie/.vscode-server/data/User/workspaceStorage/9957c8de7296fe8b5ee0fb817768a06b/ms-python.python/pythonrc.py
+PYTHON_BASIC_REPL=1
+RANK=0
+SHELL=/bin/bash
+SHLVL=2
+SSH_CLIENT=192.168.204.119 50325 22
+SSH_CONNECTION=192.168.204.119 50325 192.168.0.6 22
+TERM=xterm-256color
+TERM_PROGRAM=vscode
+TERM_PROGRAM_VERSION=1.111.0
+TOKENIZERS_PARALLELISM=false
+TORCH_NCCL_ASYNC_ERROR_HANDLING=1
+USER=gongchuanjie
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=/home/gongchuanjie/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-e1d8ed2867c62610.txt
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VSCODE_GIT_ASKPASS_MAIN=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/extensions/git/dist/askpass-main.js
+VSCODE_GIT_ASKPASS_NODE=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/node
+VSCODE_GIT_IPC_HANDLE=/run/user/1011/vscode-git-0aad34358a.sock
+VSCODE_IPC_HOOK_CLI=/run/user/1011/vscode-ipc-dbd762be-5b77-483b-95de-20f9fabb68d8.sock
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+WORLD_SIZE=1
+XDG_DATA_DIRS=/usr/local/share:/usr/share:/var/lib/snapd/desktop
+XDG_RUNTIME_DIR=/run/user/1011
+XDG_SESSION_CLASS=user
+XDG_SESSION_ID=20828
+XDG_SESSION_TYPE=tty
+_=/home/gongchuanjie/miniconda3/envs/sam3/bin/python
+_CE_CONDA=
+_CE_M=
+_CONDA_EXE=/home/gongchuanjie/miniconda3/bin/conda
+_CONDA_ROOT=/home/gongchuanjie/miniconda3
+
+INFO 2026-03-11 14:28:06,147 trainer.py:1065: Setting up components: Model, loss, optim, meters etc.
+INFO 2026-03-11 14:28:06,147 logger.py:  61: TensorBoard SummaryWriter instantiated. Files will be stored in: /home/gongchuanjie/work/SAM3_finetune/outputs/min_valid_eval/tensorboard
+INFO 2026-03-11 14:28:36,395 trainer.py:1135: ====================
+INFO 2026-03-11 14:28:36,396 trainer.py:1136: Summary for model <class 'sam3.model.sam3_image.Sam3Image'>
+INFO 2026-03-11 14:28:36,400 trainer.py:1137: Model is Sam3Image(
+  (backbone): SAM3VLBackbone(
+    (vision_backbone): Sam3DualViTDetNeck(
+      (trunk): ViT(
+        (patch_embed): PatchEmbed(
+          (proj): Conv2d(3, 1024, kernel_size=(14, 14), stride=(14, 14), bias=False)
+        )
+        (blocks): ModuleList(
+          (0): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): Identity()
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (1): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.003)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (2): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.006)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (3): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.010)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (4): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.013)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (5): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.016)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (6): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.019)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (7): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.023)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (8): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.026)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (9): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.029)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (10): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.032)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (11): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.035)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (12): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.039)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (13): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.042)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (14): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.045)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (15): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.048)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (16): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.052)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (17): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.055)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (18): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.058)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (19): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.061)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (20): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.065)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (21): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.068)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (22): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.071)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (23): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.074)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (24): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.077)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (25): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.081)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (26): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.084)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (27): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.087)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (28): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.090)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (29): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.094)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (30): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.097)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (31): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.100)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+        )
+        (ln_pre): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+        (ln_post): Identity()
+      )
+      (position_encoding): PositionEmbeddingSine()
+      (convs): ModuleList(
+        (0): Sequential(
+          (dconv_2x2_0): ConvTranspose2d(1024, 512, kernel_size=(2, 2), stride=(2, 2))
+          (gelu): GELU(approximate='none')
+          (dconv_2x2_1): ConvTranspose2d(512, 256, kernel_size=(2, 2), stride=(2, 2))
+          (conv_1x1): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (1): Sequential(
+          (dconv_2x2): ConvTranspose2d(1024, 512, kernel_size=(2, 2), stride=(2, 2))
+          (conv_1x1): Conv2d(512, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (2): Sequential(
+          (conv_1x1): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (3): Sequential(
+          (maxpool_2x2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+          (conv_1x1): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+      )
+    )
+    (language_backbone): VETextEncoder(
+      (encoder): TextTransformer(
+        (token_embedding): Embedding(49408, 1024)
+        (transformer): Transformer(
+          (resblocks): ModuleList(
+            (0-23): 24 x ResidualAttentionBlock(
+              (attn): MultiheadAttention(
+                (out_proj): NonDynamicallyQuantizableLinear(in_features=1024, out_features=1024, bias=True)
+              )
+              (ln_1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+              (ln_2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+              (ls_1): Identity()
+              (ls_2): Identity()
+              (mlp): Sequential(
+                (c_fc): Linear(in_features=1024, out_features=4096, bias=True)
+                (gelu): GELU(approximate='none')
+                (c_proj): Linear(in_features=4096, out_features=1024, bias=True)
+              )
+            )
+          )
+        )
+        (ln_final): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+      )
+      (resizer): Linear(in_features=1024, out_features=256, bias=True)
+    )
+  )
+  (geometry_encoder): SequenceGeometryEncoder(
+    (pos_enc): PositionEmbeddingSine()
+    (label_embed): Embedding(2, 256)
+    (cls_embed): Embedding(1, 256)
+    (points_direct_project): Linear(in_features=2, out_features=256, bias=True)
+    (points_pool_project): Linear(in_features=256, out_features=256, bias=True)
+    (points_pos_enc_project): Linear(in_features=256, out_features=256, bias=True)
+    (boxes_direct_project): Linear(in_features=4, out_features=256, bias=True)
+    (boxes_pool_project): Conv2d(256, 256, kernel_size=(7, 7), stride=(1, 1))
+    (boxes_pos_enc_project): Linear(in_features=258, out_features=256, bias=True)
+    (final_proj): Linear(in_features=256, out_features=256, bias=True)
+    (norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (img_pre_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (encode): ModuleList(
+      (0-2): 3 x TransformerEncoderLayer(
+        (self_attn): MultiheadAttentionWrapper(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+        )
+        (cross_attn_image): MultiheadAttentionWrapper(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+        )
+        (linear1): Linear(in_features=256, out_features=2048, bias=True)
+        (dropout): Dropout(p=0.1, inplace=False)
+        (linear2): Linear(in_features=2048, out_features=256, bias=True)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+      )
+    )
+    (encode_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+  )
+  (transformer): TransformerWrapper(
+    (encoder): TransformerEncoderFusion(
+      (layers): ModuleList(
+        (0-5): 6 x TransformerEncoderLayer(
+          (self_attn): MultiheadAttentionWrapper(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (cross_attn_image): MultiheadAttentionWrapper(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (linear1): Linear(in_features=256, out_features=2048, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+          (linear2): Linear(in_features=2048, out_features=256, bias=True)
+          (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (dropout1): Dropout(p=0.1, inplace=False)
+          (dropout2): Dropout(p=0.1, inplace=False)
+          (dropout3): Dropout(p=0.1, inplace=False)
+        )
+      )
+    )
+    (decoder): TransformerDecoder(
+      (layers): ModuleList(
+        (0-5): 6 x TransformerDecoderLayer(
+          (cross_attn): MultiheadAttentionWrapper(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout1): Dropout(p=0.1, inplace=False)
+          (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (ca_text): MultiheadAttention(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (catext_dropout): Dropout(p=0.1, inplace=False)
+          (catext_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (self_attn): MultiheadAttention(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout2): Dropout(p=0.1, inplace=False)
+          (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (linear1): Linear(in_features=256, out_features=2048, bias=True)
+          (dropout3): Dropout(p=0.1, inplace=False)
+          (linear2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout4): Dropout(p=0.1, inplace=False)
+          (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        )
+      )
+      (norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      (bbox_embed): MLP(
+        (layers): ModuleList(
+          (0-1): 2 x Linear(in_features=256, out_features=256, bias=True)
+          (2): Linear(in_features=256, out_features=4, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (query_embed): Embedding(200, 256)
+      (reference_points): Embedding(200, 4)
+      (boxRPB_embed_x): MLP(
+        (layers): ModuleList(
+          (0): Linear(in_features=2, out_features=256, bias=True)
+          (1): Linear(in_features=256, out_features=8, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (boxRPB_embed_y): MLP(
+        (layers): ModuleList(
+          (0): Linear(in_features=2, out_features=256, bias=True)
+          (1): Linear(in_features=256, out_features=8, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (presence_token): Embedding(1, 256)
+      (presence_token_head): MLP(
+        (layers): ModuleList(
+          (0-1): 2 x Linear(in_features=256, out_features=256, bias=True)
+          (2): Linear(in_features=256, out_features=1, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (presence_token_out_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      (ref_point_head): MLP(
+        (layers): ModuleList(
+          (0): Linear(in_features=512, out_features=256, bias=True)
+          (1): Linear(in_features=256, out_features=256, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+    )
+  )
+  (dot_prod_scoring): DotProductScoring(
+    (prompt_mlp): MLP(
+      (layers): ModuleList(
+        (0): Linear(in_features=256, out_features=2048, bias=True)
+        (1): Linear(in_features=2048, out_features=256, bias=True)
+      )
+      (drop): Dropout(p=0.1, inplace=False)
+      (out_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    )
+    (prompt_proj): Linear(in_features=256, out_features=256, bias=True)
+    (hs_proj): Linear(in_features=256, out_features=256, bias=True)
+  )
+)
+INFO 2026-03-11 14:28:36,402 trainer.py:1138: 	Total parameters 838 M
+INFO 2026-03-11 14:28:36,402 trainer.py:1139: 	Trainable parameters 838 M
+INFO 2026-03-11 14:28:36,402 trainer.py:1142: 	Non-Trainable parameters 0  
+INFO 2026-03-11 14:28:36,402 trainer.py:1145: ====================
+INFO 2026-03-11 14:28:38,189 coco_writer.py:  93: Created prediction dump directory: /home/gongchuanjie/work/SAM3_finetune/outputs/min_valid_eval/dumps/road_crack_bbox_only_min_valid
+INFO 2026-03-11 14:28:38,190 trainer.py:1099: Finished setting up components: Model, loss, optim, meters etc.
+INFO 2026-03-11 14:28:38,190 trainer.py: 323: Moving components to device cuda:0 and local rank 0.
+INFO 2026-03-11 14:28:40,335 trainer.py: 329: Done moving components to device cuda:0 and local rank 0.
+INFO 2026-03-11 14:28:42,592 train_utils.py: 269: Val Epoch: [0][0/5] | Batch Time: 1.56 (1.56) | Data Time: 0.09 (0.09) | Mem (GB): 8.00 (8.00/8.00) | Time Elapsed: 00d 00h 00m | Losses/val_all_loss: 0.00e+00 (0.00e+00) | Losses/val_default_loss: 0.00e+00 (0.00e+00) | val_bboxonly/detection/: 0.0000
+INFO 2026-03-11 14:28:43,616 trainer.py:1027: Estimated time remaining: 00d 00h 00m
+INFO 2026-03-11 14:28:43,616 trainer.py: 969: Synchronizing meters
+INFO 2026-03-11 14:28:43,616 coco_writer.py: 131: Prediction Dumper: Synchronizing between processes
+INFO 2026-03-11 14:28:43,616 coco_writer.py: 166: Prediction Dumper: Gathering predictions from all processes
+INFO 2026-03-11 14:28:43,830 coco_writer.py: 147: Prediction Dumper: Dumping merged predictions to /home/gongchuanjie/work/SAM3_finetune/outputs/min_valid_eval/dumps/road_crack_bbox_only_min_valid/coco_predictions_bbox.json
+INFO 2026-03-11 14:28:43,834 coco_eval_offline.py: 146: OfflineCoco evaluator: Loading groundtruth
+INFO 2026-03-11 14:28:43,834 coco_eval_offline.py: 150: Coco evaluator: Creating the result file
+INFO 2026-03-11 14:28:43,836 coco_eval_offline.py: 154: Coco evaluator: Running evaluation
+INFO 2026-03-11 14:28:43,882 trainer.py: 750: Meters: {'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP': 0.00042710860092197786, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_50': 0.0008866558297620806, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_75': 0.0002414875633904854, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_small': -1.0, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_medium': 0.0, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_large': 0.002117637639774759, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_maxDets@1': 0.0, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_maxDets@10': 0.021052631578947368, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_maxDets@100': 0.03684210526315789, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_small': -1.0, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_medium': 0.0, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_large': 0.1, 'Losses/val_all_loss': 0, 'Losses/val_default_loss': 0, 'Losses/val_bboxonly_core_loss': 0.0, 'Trainer/where': 0.0, 'Trainer/epoch': 0, 'Trainer/steps_val': 5}
+INFO 2026-03-11 14:38:49,587 train_utils.py: 106: MACHINE SEED: 123
+INFO 2026-03-11 14:38:49,589 train_utils.py: 152: Logging ENV_VARIABLES
+INFO 2026-03-11 14:38:49,589 train_utils.py: 153: BROWSER=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/bin/helpers/browser.sh
+BUNDLED_DEBUGPY_PATH=/home/gongchuanjie/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy
+COLORTERM=truecolor
+CONDA_DEFAULT_ENV=sam3
+CONDA_EXE=/home/gongchuanjie/miniconda3/bin/conda
+CONDA_PREFIX=/home/gongchuanjie/miniconda3/envs/sam3
+CONDA_PREFIX_1=/home/gongchuanjie/miniconda3
+CONDA_PROMPT_MODIFIER=(sam3) 
+CONDA_PYTHON_EXE=/home/gongchuanjie/miniconda3/bin/python
+CONDA_SHLVL=2
+CUDA_MODULE_LOADING=LAZY
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1011/bus
+GIT_ASKPASS=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/extensions/git/dist/askpass.sh
+HOME=/home/gongchuanjie
+HYDRA_FULL_ERROR=1
+LANG=en_US.UTF-8
+LC_ADDRESS=zh_CN.UTF-8
+LC_IDENTIFICATION=zh_CN.UTF-8
+LC_MEASUREMENT=zh_CN.UTF-8
+LC_MONETARY=zh_CN.UTF-8
+LC_NAME=zh_CN.UTF-8
+LC_NUMERIC=zh_CN.UTF-8
+LC_PAPER=zh_CN.UTF-8
+LC_TELEPHONE=zh_CN.UTF-8
+LC_TIME=zh_CN.UTF-8
+LESSCLOSE=/usr/bin/lesspipe %s %s
+LESSOPEN=| /usr/bin/lesspipe %s
+LOCAL_RANK=0
+LOGNAME=gongchuanjie
+LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:
+MASTER_ADDR=localhost
+MASTER_PORT=48672
+MOTD_SHOWN=pam
+OLDPWD=/home/gongchuanjie/work
+PATH=/home/gongchuanjie/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/gongchuanjie/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/bin/remote-cli:/home/gongchuanjie/miniconda3/envs/sam3/bin:/home/gongchuanjie/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/gongchuanjie/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts:/home/gongchuanjie/miniconda3/envs/sam3/lib/python3.12/site-packages/decord
+PWD=/home/gongchuanjie/work/SAM3_reproduce/sam3
+PYDEVD_DISABLE_FILE_VALIDATION=1
+PYTHONSTARTUP=/home/gongchuanjie/.vscode-server/data/User/workspaceStorage/9957c8de7296fe8b5ee0fb817768a06b/ms-python.python/pythonrc.py
+PYTHON_BASIC_REPL=1
+RANK=0
+SHELL=/bin/bash
+SHLVL=2
+SSH_CLIENT=192.168.204.119 50325 22
+SSH_CONNECTION=192.168.204.119 50325 192.168.0.6 22
+TERM=xterm-256color
+TERM_PROGRAM=vscode
+TERM_PROGRAM_VERSION=1.111.0
+TOKENIZERS_PARALLELISM=false
+TORCH_NCCL_ASYNC_ERROR_HANDLING=1
+USER=gongchuanjie
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=/home/gongchuanjie/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-e1d8ed2867c62610.txt
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VSCODE_GIT_ASKPASS_MAIN=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/extensions/git/dist/askpass-main.js
+VSCODE_GIT_ASKPASS_NODE=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/node
+VSCODE_GIT_IPC_HANDLE=/run/user/1011/vscode-git-0aad34358a.sock
+VSCODE_IPC_HOOK_CLI=/run/user/1011/vscode-ipc-dbd762be-5b77-483b-95de-20f9fabb68d8.sock
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+WORLD_SIZE=1
+XDG_DATA_DIRS=/usr/local/share:/usr/share:/var/lib/snapd/desktop
+XDG_RUNTIME_DIR=/run/user/1011
+XDG_SESSION_CLASS=user
+XDG_SESSION_ID=20828
+XDG_SESSION_TYPE=tty
+_=/home/gongchuanjie/miniconda3/envs/sam3/bin/python
+_CE_CONDA=
+_CE_M=
+_CONDA_EXE=/home/gongchuanjie/miniconda3/bin/conda
+_CONDA_ROOT=/home/gongchuanjie/miniconda3
+
+INFO 2026-03-11 14:38:49,590 trainer.py:1065: Setting up components: Model, loss, optim, meters etc.
+INFO 2026-03-11 14:38:49,590 logger.py:  61: TensorBoard SummaryWriter instantiated. Files will be stored in: /home/gongchuanjie/work/SAM3_finetune/outputs/min_valid_eval/tensorboard
+INFO 2026-03-11 14:39:05,141 trainer.py:1135: ====================
+INFO 2026-03-11 14:39:05,141 trainer.py:1136: Summary for model <class 'sam3.model.sam3_image.Sam3Image'>
+INFO 2026-03-11 14:39:05,147 trainer.py:1137: Model is Sam3Image(
+  (backbone): SAM3VLBackbone(
+    (vision_backbone): Sam3DualViTDetNeck(
+      (trunk): ViT(
+        (patch_embed): PatchEmbed(
+          (proj): Conv2d(3, 1024, kernel_size=(14, 14), stride=(14, 14), bias=False)
+        )
+        (blocks): ModuleList(
+          (0): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): Identity()
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (1): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.003)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (2): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.006)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (3): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.010)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (4): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.013)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (5): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.016)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (6): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.019)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (7): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.023)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (8): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.026)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (9): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.029)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (10): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.032)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (11): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.035)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (12): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.039)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (13): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.042)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (14): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.045)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (15): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.048)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (16): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.052)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (17): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.055)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (18): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.058)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (19): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.061)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (20): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.065)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (21): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.068)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (22): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.071)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (23): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.074)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (24): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.077)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (25): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.081)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (26): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.084)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (27): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.087)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (28): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.090)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (29): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.094)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (30): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.097)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (31): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.100)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+        )
+        (ln_pre): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+        (ln_post): Identity()
+      )
+      (position_encoding): PositionEmbeddingSine()
+      (convs): ModuleList(
+        (0): Sequential(
+          (dconv_2x2_0): ConvTranspose2d(1024, 512, kernel_size=(2, 2), stride=(2, 2))
+          (gelu): GELU(approximate='none')
+          (dconv_2x2_1): ConvTranspose2d(512, 256, kernel_size=(2, 2), stride=(2, 2))
+          (conv_1x1): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (1): Sequential(
+          (dconv_2x2): ConvTranspose2d(1024, 512, kernel_size=(2, 2), stride=(2, 2))
+          (conv_1x1): Conv2d(512, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (2): Sequential(
+          (conv_1x1): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (3): Sequential(
+          (maxpool_2x2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+          (conv_1x1): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+      )
+    )
+    (language_backbone): VETextEncoder(
+      (encoder): TextTransformer(
+        (token_embedding): Embedding(49408, 1024)
+        (transformer): Transformer(
+          (resblocks): ModuleList(
+            (0-23): 24 x ResidualAttentionBlock(
+              (attn): MultiheadAttention(
+                (out_proj): NonDynamicallyQuantizableLinear(in_features=1024, out_features=1024, bias=True)
+              )
+              (ln_1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+              (ln_2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+              (ls_1): Identity()
+              (ls_2): Identity()
+              (mlp): Sequential(
+                (c_fc): Linear(in_features=1024, out_features=4096, bias=True)
+                (gelu): GELU(approximate='none')
+                (c_proj): Linear(in_features=4096, out_features=1024, bias=True)
+              )
+            )
+          )
+        )
+        (ln_final): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+      )
+      (resizer): Linear(in_features=1024, out_features=256, bias=True)
+    )
+  )
+  (geometry_encoder): SequenceGeometryEncoder(
+    (pos_enc): PositionEmbeddingSine()
+    (label_embed): Embedding(2, 256)
+    (cls_embed): Embedding(1, 256)
+    (points_direct_project): Linear(in_features=2, out_features=256, bias=True)
+    (points_pool_project): Linear(in_features=256, out_features=256, bias=True)
+    (points_pos_enc_project): Linear(in_features=256, out_features=256, bias=True)
+    (boxes_direct_project): Linear(in_features=4, out_features=256, bias=True)
+    (boxes_pool_project): Conv2d(256, 256, kernel_size=(7, 7), stride=(1, 1))
+    (boxes_pos_enc_project): Linear(in_features=258, out_features=256, bias=True)
+    (final_proj): Linear(in_features=256, out_features=256, bias=True)
+    (norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (img_pre_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (encode): ModuleList(
+      (0-2): 3 x TransformerEncoderLayer(
+        (self_attn): MultiheadAttentionWrapper(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+        )
+        (cross_attn_image): MultiheadAttentionWrapper(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+        )
+        (linear1): Linear(in_features=256, out_features=2048, bias=True)
+        (dropout): Dropout(p=0.1, inplace=False)
+        (linear2): Linear(in_features=2048, out_features=256, bias=True)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+      )
+    )
+    (encode_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+  )
+  (transformer): TransformerWrapper(
+    (encoder): TransformerEncoderFusion(
+      (layers): ModuleList(
+        (0-5): 6 x TransformerEncoderLayer(
+          (self_attn): MultiheadAttentionWrapper(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (cross_attn_image): MultiheadAttentionWrapper(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (linear1): Linear(in_features=256, out_features=2048, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+          (linear2): Linear(in_features=2048, out_features=256, bias=True)
+          (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (dropout1): Dropout(p=0.1, inplace=False)
+          (dropout2): Dropout(p=0.1, inplace=False)
+          (dropout3): Dropout(p=0.1, inplace=False)
+        )
+      )
+    )
+    (decoder): TransformerDecoder(
+      (layers): ModuleList(
+        (0-5): 6 x TransformerDecoderLayer(
+          (cross_attn): MultiheadAttentionWrapper(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout1): Dropout(p=0.1, inplace=False)
+          (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (ca_text): MultiheadAttention(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (catext_dropout): Dropout(p=0.1, inplace=False)
+          (catext_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (self_attn): MultiheadAttention(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout2): Dropout(p=0.1, inplace=False)
+          (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (linear1): Linear(in_features=256, out_features=2048, bias=True)
+          (dropout3): Dropout(p=0.1, inplace=False)
+          (linear2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout4): Dropout(p=0.1, inplace=False)
+          (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        )
+      )
+      (norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      (bbox_embed): MLP(
+        (layers): ModuleList(
+          (0-1): 2 x Linear(in_features=256, out_features=256, bias=True)
+          (2): Linear(in_features=256, out_features=4, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (query_embed): Embedding(200, 256)
+      (reference_points): Embedding(200, 4)
+      (boxRPB_embed_x): MLP(
+        (layers): ModuleList(
+          (0): Linear(in_features=2, out_features=256, bias=True)
+          (1): Linear(in_features=256, out_features=8, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (boxRPB_embed_y): MLP(
+        (layers): ModuleList(
+          (0): Linear(in_features=2, out_features=256, bias=True)
+          (1): Linear(in_features=256, out_features=8, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (presence_token): Embedding(1, 256)
+      (presence_token_head): MLP(
+        (layers): ModuleList(
+          (0-1): 2 x Linear(in_features=256, out_features=256, bias=True)
+          (2): Linear(in_features=256, out_features=1, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (presence_token_out_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      (ref_point_head): MLP(
+        (layers): ModuleList(
+          (0): Linear(in_features=512, out_features=256, bias=True)
+          (1): Linear(in_features=256, out_features=256, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+    )
+  )
+  (dot_prod_scoring): DotProductScoring(
+    (prompt_mlp): MLP(
+      (layers): ModuleList(
+        (0): Linear(in_features=256, out_features=2048, bias=True)
+        (1): Linear(in_features=2048, out_features=256, bias=True)
+      )
+      (drop): Dropout(p=0.1, inplace=False)
+      (out_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    )
+    (prompt_proj): Linear(in_features=256, out_features=256, bias=True)
+    (hs_proj): Linear(in_features=256, out_features=256, bias=True)
+  )
+)
+INFO 2026-03-11 14:39:05,148 trainer.py:1138: 	Total parameters 838 M
+INFO 2026-03-11 14:39:05,148 trainer.py:1139: 	Trainable parameters 838 M
+INFO 2026-03-11 14:39:05,148 trainer.py:1142: 	Non-Trainable parameters 0  
+INFO 2026-03-11 14:39:05,148 trainer.py:1145: ====================
+INFO 2026-03-11 14:39:06,729 coco_writer.py:  93: Created prediction dump directory: /home/gongchuanjie/work/SAM3_finetune/outputs/min_valid_eval/dumps/road_crack_bbox_only_min_valid
+INFO 2026-03-11 14:39:06,730 trainer.py:1099: Finished setting up components: Model, loss, optim, meters etc.
+INFO 2026-03-11 14:39:06,730 trainer.py: 323: Moving components to device cuda:0 and local rank 0.
+INFO 2026-03-11 14:39:08,190 trainer.py: 329: Done moving components to device cuda:0 and local rank 0.
+INFO 2026-03-11 14:39:09,563 train_utils.py: 269: Val Epoch: [0][0/5] | Batch Time: 1.07 (1.07) | Data Time: 0.05 (0.05) | Mem (GB): 8.00 (8.00/8.00) | Time Elapsed: 00d 00h 00m | Losses/val_all_loss: 0.00e+00 (0.00e+00) | Losses/val_default_loss: 0.00e+00 (0.00e+00) | val_bboxonly/detection/: 0.0000
+INFO 2026-03-11 14:39:10,579 trainer.py:1027: Estimated time remaining: 00d 00h 00m
+INFO 2026-03-11 14:39:10,579 trainer.py: 969: Synchronizing meters
+INFO 2026-03-11 14:39:10,579 coco_writer.py: 131: Prediction Dumper: Synchronizing between processes
+INFO 2026-03-11 14:39:10,579 coco_writer.py: 166: Prediction Dumper: Gathering predictions from all processes
+INFO 2026-03-11 14:39:10,804 coco_writer.py: 147: Prediction Dumper: Dumping merged predictions to /home/gongchuanjie/work/SAM3_finetune/outputs/min_valid_eval/dumps/road_crack_bbox_only_min_valid/coco_predictions_bbox.json
+INFO 2026-03-11 14:39:10,808 coco_eval_offline.py: 146: OfflineCoco evaluator: Loading groundtruth
+INFO 2026-03-11 14:39:10,808 coco_eval_offline.py: 150: Coco evaluator: Creating the result file
+INFO 2026-03-11 14:39:10,810 coco_eval_offline.py: 154: Coco evaluator: Running evaluation
+INFO 2026-03-11 14:39:10,846 trainer.py: 750: Meters: {'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP': 0.1060855345801114, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_50': 0.17437688326488468, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_75': 0.11412193850964045, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_small': -1.0, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_medium': 0.0092743960921482, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_large': 0.296815892675143, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_maxDets@1': 0.05789473684210526, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_maxDets@10': 0.2473684210526316, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_maxDets@100': 0.3368421052631579, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_small': -1.0, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_medium': 0.13333333333333333, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_large': 0.6857142857142857, 'Losses/val_all_loss': 0, 'Losses/val_default_loss': 0, 'Losses/val_bboxonly_core_loss': 0.0, 'Trainer/where': 0.0, 'Trainer/epoch': 0, 'Trainer/steps_val': 5}
+INFO 2026-03-11 14:46:08,135 train_utils.py: 106: MACHINE SEED: 123
+INFO 2026-03-11 14:46:08,137 train_utils.py: 152: Logging ENV_VARIABLES
+INFO 2026-03-11 14:46:08,138 train_utils.py: 153: BROWSER=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/bin/helpers/browser.sh
+BUNDLED_DEBUGPY_PATH=/home/gongchuanjie/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy
+COLORTERM=truecolor
+CONDA_DEFAULT_ENV=sam3
+CONDA_EXE=/home/gongchuanjie/miniconda3/bin/conda
+CONDA_PREFIX=/home/gongchuanjie/miniconda3/envs/sam3
+CONDA_PREFIX_1=/home/gongchuanjie/miniconda3
+CONDA_PROMPT_MODIFIER=(sam3) 
+CONDA_PYTHON_EXE=/home/gongchuanjie/miniconda3/bin/python
+CONDA_SHLVL=2
+CUDA_MODULE_LOADING=LAZY
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1011/bus
+GIT_ASKPASS=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/extensions/git/dist/askpass.sh
+HOME=/home/gongchuanjie
+HYDRA_FULL_ERROR=1
+LANG=en_US.UTF-8
+LC_ADDRESS=zh_CN.UTF-8
+LC_IDENTIFICATION=zh_CN.UTF-8
+LC_MEASUREMENT=zh_CN.UTF-8
+LC_MONETARY=zh_CN.UTF-8
+LC_NAME=zh_CN.UTF-8
+LC_NUMERIC=zh_CN.UTF-8
+LC_PAPER=zh_CN.UTF-8
+LC_TELEPHONE=zh_CN.UTF-8
+LC_TIME=zh_CN.UTF-8
+LESSCLOSE=/usr/bin/lesspipe %s %s
+LESSOPEN=| /usr/bin/lesspipe %s
+LOCAL_RANK=0
+LOGNAME=gongchuanjie
+LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:
+MASTER_ADDR=localhost
+MASTER_PORT=29861
+MOTD_SHOWN=pam
+OLDPWD=/home/gongchuanjie/work
+PATH=/home/gongchuanjie/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/gongchuanjie/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/bin/remote-cli:/home/gongchuanjie/miniconda3/envs/sam3/bin:/home/gongchuanjie/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/gongchuanjie/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts:/home/gongchuanjie/miniconda3/envs/sam3/lib/python3.12/site-packages/decord
+PWD=/home/gongchuanjie/work/SAM3_reproduce/sam3
+PYDEVD_DISABLE_FILE_VALIDATION=1
+PYTHONSTARTUP=/home/gongchuanjie/.vscode-server/data/User/workspaceStorage/9957c8de7296fe8b5ee0fb817768a06b/ms-python.python/pythonrc.py
+PYTHON_BASIC_REPL=1
+RANK=0
+SHELL=/bin/bash
+SHLVL=2
+SSH_CLIENT=192.168.204.119 50325 22
+SSH_CONNECTION=192.168.204.119 50325 192.168.0.6 22
+TERM=xterm-256color
+TERM_PROGRAM=vscode
+TERM_PROGRAM_VERSION=1.111.0
+TOKENIZERS_PARALLELISM=false
+TORCH_NCCL_ASYNC_ERROR_HANDLING=1
+USER=gongchuanjie
+VSCODE_DEBUGPY_ADAPTER_ENDPOINTS=/home/gongchuanjie/.vscode-server/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-e1d8ed2867c62610.txt
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+VSCODE_GIT_ASKPASS_MAIN=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/extensions/git/dist/askpass-main.js
+VSCODE_GIT_ASKPASS_NODE=/home/gongchuanjie/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/node
+VSCODE_GIT_IPC_HANDLE=/run/user/1011/vscode-git-0aad34358a.sock
+VSCODE_IPC_HOOK_CLI=/run/user/1011/vscode-ipc-dbd762be-5b77-483b-95de-20f9fabb68d8.sock
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+WORLD_SIZE=1
+XDG_DATA_DIRS=/usr/local/share:/usr/share:/var/lib/snapd/desktop
+XDG_RUNTIME_DIR=/run/user/1011
+XDG_SESSION_CLASS=user
+XDG_SESSION_ID=20828
+XDG_SESSION_TYPE=tty
+_=/home/gongchuanjie/miniconda3/envs/sam3/bin/python
+_CE_CONDA=
+_CE_M=
+_CONDA_EXE=/home/gongchuanjie/miniconda3/bin/conda
+_CONDA_ROOT=/home/gongchuanjie/miniconda3
+
+INFO 2026-03-11 14:46:08,139 trainer.py:1065: Setting up components: Model, loss, optim, meters etc.
+INFO 2026-03-11 14:46:08,139 logger.py:  61: TensorBoard SummaryWriter instantiated. Files will be stored in: /home/gongchuanjie/work/SAM3_finetune/outputs/min_valid_eval/tensorboard
+INFO 2026-03-11 14:46:22,828 trainer.py:1135: ====================
+INFO 2026-03-11 14:46:22,829 trainer.py:1136: Summary for model <class 'sam3.model.sam3_image.Sam3Image'>
+INFO 2026-03-11 14:46:22,835 trainer.py:1137: Model is Sam3Image(
+  (backbone): SAM3VLBackbone(
+    (vision_backbone): Sam3DualViTDetNeck(
+      (trunk): ViT(
+        (patch_embed): PatchEmbed(
+          (proj): Conv2d(3, 1024, kernel_size=(14, 14), stride=(14, 14), bias=False)
+        )
+        (blocks): ModuleList(
+          (0): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): Identity()
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (1): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.003)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (2): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.006)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (3): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.010)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (4): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.013)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (5): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.016)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (6): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.019)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (7): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.023)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (8): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.026)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (9): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.029)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (10): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.032)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (11): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.035)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (12): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.039)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (13): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.042)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (14): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.045)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (15): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.048)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (16): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.052)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (17): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.055)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (18): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.058)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (19): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.061)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (20): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.065)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (21): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.068)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (22): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.071)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (23): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.074)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (24): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.077)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (25): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.081)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (26): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.084)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (27): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.087)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (28): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.090)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (29): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.094)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (30): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.097)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+          (31): Block(
+            (norm1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (attn): Attention(
+              (qkv): Linear(in_features=1024, out_features=3072, bias=True)
+              (proj): Linear(in_features=1024, out_features=1024, bias=True)
+            )
+            (ls1): Identity()
+            (drop_path): DropPath(drop_prob=0.100)
+            (norm2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+            (mlp): Mlp(
+              (fc1): Linear(in_features=1024, out_features=4736, bias=True)
+              (act): GELU(approximate='none')
+              (drop1): Dropout(p=0.0, inplace=False)
+              (norm): Identity()
+              (fc2): Linear(in_features=4736, out_features=1024, bias=True)
+              (drop2): Dropout(p=0.0, inplace=False)
+            )
+            (ls2): Identity()
+            (dropout): Dropout(p=0.0, inplace=False)
+          )
+        )
+        (ln_pre): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+        (ln_post): Identity()
+      )
+      (position_encoding): PositionEmbeddingSine()
+      (convs): ModuleList(
+        (0): Sequential(
+          (dconv_2x2_0): ConvTranspose2d(1024, 512, kernel_size=(2, 2), stride=(2, 2))
+          (gelu): GELU(approximate='none')
+          (dconv_2x2_1): ConvTranspose2d(512, 256, kernel_size=(2, 2), stride=(2, 2))
+          (conv_1x1): Conv2d(256, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (1): Sequential(
+          (dconv_2x2): ConvTranspose2d(1024, 512, kernel_size=(2, 2), stride=(2, 2))
+          (conv_1x1): Conv2d(512, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (2): Sequential(
+          (conv_1x1): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+        (3): Sequential(
+          (maxpool_2x2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+          (conv_1x1): Conv2d(1024, 256, kernel_size=(1, 1), stride=(1, 1))
+          (conv_3x3): Conv2d(256, 256, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1))
+        )
+      )
+    )
+    (language_backbone): VETextEncoder(
+      (encoder): TextTransformer(
+        (token_embedding): Embedding(49408, 1024)
+        (transformer): Transformer(
+          (resblocks): ModuleList(
+            (0-23): 24 x ResidualAttentionBlock(
+              (attn): MultiheadAttention(
+                (out_proj): NonDynamicallyQuantizableLinear(in_features=1024, out_features=1024, bias=True)
+              )
+              (ln_1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+              (ln_2): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+              (ls_1): Identity()
+              (ls_2): Identity()
+              (mlp): Sequential(
+                (c_fc): Linear(in_features=1024, out_features=4096, bias=True)
+                (gelu): GELU(approximate='none')
+                (c_proj): Linear(in_features=4096, out_features=1024, bias=True)
+              )
+            )
+          )
+        )
+        (ln_final): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+      )
+      (resizer): Linear(in_features=1024, out_features=256, bias=True)
+    )
+  )
+  (geometry_encoder): SequenceGeometryEncoder(
+    (pos_enc): PositionEmbeddingSine()
+    (label_embed): Embedding(2, 256)
+    (cls_embed): Embedding(1, 256)
+    (points_direct_project): Linear(in_features=2, out_features=256, bias=True)
+    (points_pool_project): Linear(in_features=256, out_features=256, bias=True)
+    (points_pos_enc_project): Linear(in_features=256, out_features=256, bias=True)
+    (boxes_direct_project): Linear(in_features=4, out_features=256, bias=True)
+    (boxes_pool_project): Conv2d(256, 256, kernel_size=(7, 7), stride=(1, 1))
+    (boxes_pos_enc_project): Linear(in_features=258, out_features=256, bias=True)
+    (final_proj): Linear(in_features=256, out_features=256, bias=True)
+    (norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (img_pre_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    (encode): ModuleList(
+      (0-2): 3 x TransformerEncoderLayer(
+        (self_attn): MultiheadAttentionWrapper(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+        )
+        (cross_attn_image): MultiheadAttentionWrapper(
+          (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+        )
+        (linear1): Linear(in_features=256, out_features=2048, bias=True)
+        (dropout): Dropout(p=0.1, inplace=False)
+        (linear2): Linear(in_features=2048, out_features=256, bias=True)
+        (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        (dropout1): Dropout(p=0.1, inplace=False)
+        (dropout2): Dropout(p=0.1, inplace=False)
+        (dropout3): Dropout(p=0.1, inplace=False)
+      )
+    )
+    (encode_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+  )
+  (transformer): TransformerWrapper(
+    (encoder): TransformerEncoderFusion(
+      (layers): ModuleList(
+        (0-5): 6 x TransformerEncoderLayer(
+          (self_attn): MultiheadAttentionWrapper(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (cross_attn_image): MultiheadAttentionWrapper(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (linear1): Linear(in_features=256, out_features=2048, bias=True)
+          (dropout): Dropout(p=0.1, inplace=False)
+          (linear2): Linear(in_features=2048, out_features=256, bias=True)
+          (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (dropout1): Dropout(p=0.1, inplace=False)
+          (dropout2): Dropout(p=0.1, inplace=False)
+          (dropout3): Dropout(p=0.1, inplace=False)
+        )
+      )
+    )
+    (decoder): TransformerDecoder(
+      (layers): ModuleList(
+        (0-5): 6 x TransformerDecoderLayer(
+          (cross_attn): MultiheadAttentionWrapper(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout1): Dropout(p=0.1, inplace=False)
+          (norm1): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (ca_text): MultiheadAttention(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (catext_dropout): Dropout(p=0.1, inplace=False)
+          (catext_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (self_attn): MultiheadAttention(
+            (out_proj): NonDynamicallyQuantizableLinear(in_features=256, out_features=256, bias=True)
+          )
+          (dropout2): Dropout(p=0.1, inplace=False)
+          (norm2): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+          (linear1): Linear(in_features=256, out_features=2048, bias=True)
+          (dropout3): Dropout(p=0.1, inplace=False)
+          (linear2): Linear(in_features=2048, out_features=256, bias=True)
+          (dropout4): Dropout(p=0.1, inplace=False)
+          (norm3): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+        )
+      )
+      (norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      (bbox_embed): MLP(
+        (layers): ModuleList(
+          (0-1): 2 x Linear(in_features=256, out_features=256, bias=True)
+          (2): Linear(in_features=256, out_features=4, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (query_embed): Embedding(200, 256)
+      (reference_points): Embedding(200, 4)
+      (boxRPB_embed_x): MLP(
+        (layers): ModuleList(
+          (0): Linear(in_features=2, out_features=256, bias=True)
+          (1): Linear(in_features=256, out_features=8, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (boxRPB_embed_y): MLP(
+        (layers): ModuleList(
+          (0): Linear(in_features=2, out_features=256, bias=True)
+          (1): Linear(in_features=256, out_features=8, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (presence_token): Embedding(1, 256)
+      (presence_token_head): MLP(
+        (layers): ModuleList(
+          (0-1): 2 x Linear(in_features=256, out_features=256, bias=True)
+          (2): Linear(in_features=256, out_features=1, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+      (presence_token_out_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      (ref_point_head): MLP(
+        (layers): ModuleList(
+          (0): Linear(in_features=512, out_features=256, bias=True)
+          (1): Linear(in_features=256, out_features=256, bias=True)
+        )
+        (drop): Identity()
+        (out_norm): Identity()
+      )
+    )
+  )
+  (dot_prod_scoring): DotProductScoring(
+    (prompt_mlp): MLP(
+      (layers): ModuleList(
+        (0): Linear(in_features=256, out_features=2048, bias=True)
+        (1): Linear(in_features=2048, out_features=256, bias=True)
+      )
+      (drop): Dropout(p=0.1, inplace=False)
+      (out_norm): LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+    )
+    (prompt_proj): Linear(in_features=256, out_features=256, bias=True)
+    (hs_proj): Linear(in_features=256, out_features=256, bias=True)
+  )
+)
+INFO 2026-03-11 14:46:22,835 trainer.py:1138: 	Total parameters 838 M
+INFO 2026-03-11 14:46:22,836 trainer.py:1139: 	Trainable parameters 838 M
+INFO 2026-03-11 14:46:22,836 trainer.py:1142: 	Non-Trainable parameters 0  
+INFO 2026-03-11 14:46:22,836 trainer.py:1145: ====================
+INFO 2026-03-11 14:46:24,135 coco_writer.py:  93: Created prediction dump directory: /home/gongchuanjie/work/SAM3_finetune/outputs/min_valid_eval/dumps/road_crack_bbox_only_min_valid
+INFO 2026-03-11 14:46:24,136 trainer.py:1099: Finished setting up components: Model, loss, optim, meters etc.
+INFO 2026-03-11 14:46:24,136 trainer.py: 323: Moving components to device cuda:0 and local rank 0.
+INFO 2026-03-11 14:46:24,939 trainer.py: 329: Done moving components to device cuda:0 and local rank 0.
+INFO 2026-03-11 14:46:26,104 train_utils.py: 269: Val Epoch: [0][0/5] | Batch Time: 0.86 (0.86) | Data Time: 0.04 (0.04) | Mem (GB): 8.00 (8.00/8.00) | Time Elapsed: 00d 00h 00m | Losses/val_all_loss: 0.00e+00 (0.00e+00) | Losses/val_default_loss: 0.00e+00 (0.00e+00) | val_bboxonly/detection/: 0.0000
+INFO 2026-03-11 14:46:27,152 trainer.py:1027: Estimated time remaining: 00d 00h 00m
+INFO 2026-03-11 14:46:27,152 trainer.py: 969: Synchronizing meters
+INFO 2026-03-11 14:46:27,153 coco_writer.py: 131: Prediction Dumper: Synchronizing between processes
+INFO 2026-03-11 14:46:27,153 coco_writer.py: 166: Prediction Dumper: Gathering predictions from all processes
+INFO 2026-03-11 14:46:27,356 coco_writer.py: 147: Prediction Dumper: Dumping merged predictions to /home/gongchuanjie/work/SAM3_finetune/outputs/min_valid_eval/dumps/road_crack_bbox_only_min_valid/coco_predictions_bbox.json
+INFO 2026-03-11 14:46:27,360 coco_eval_offline.py: 146: OfflineCoco evaluator: Loading groundtruth
+INFO 2026-03-11 14:46:27,360 coco_eval_offline.py: 150: Coco evaluator: Creating the result file
+INFO 2026-03-11 14:46:27,362 coco_eval_offline.py: 154: Coco evaluator: Running evaluation
+INFO 2026-03-11 14:46:27,406 trainer.py: 750: Meters: {'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP': 0.1060855345801114, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_50': 0.17437688326488468, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_75': 0.11412193850964045, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_small': -1.0, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_medium': 0.0092743960921482, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AP_large': 0.296815892675143, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_maxDets@1': 0.05789473684210526, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_maxDets@10': 0.2473684210526316, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_maxDets@100': 0.3368421052631579, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_small': -1.0, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_medium': 0.13333333333333333, 'Meters_train/val_bboxonly/detection/coco_eval_bbox_AR_large': 0.6857142857142857, 'Losses/val_all_loss': 0, 'Losses/val_default_loss': 0, 'Losses/val_bboxonly_core_loss': 0.0, 'Trainer/where': 0.0, 'Trainer/epoch': 0, 'Trainer/steps_val': 5}

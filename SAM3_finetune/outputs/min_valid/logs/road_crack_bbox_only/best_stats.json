@@ -1,0 +1,13 @@
+{"Trainer/where": 0.04, "Trainer/epoch": 0, "Trainer/steps_train": 5}
+{"Trainer/where": 0.09, "Trainer/epoch": 1, "Trainer/steps_train": 10}
+{"Trainer/where": 0.13999999999999999, "Trainer/epoch": 2, "Trainer/steps_train": 15}
+{"Trainer/where": 0.19, "Trainer/epoch": 3, "Trainer/steps_train": 20}
+{"Trainer/where": 0.225, "Trainer/epoch": 4, "Trainer/steps_train": 22}
+{"Trainer/where": 0.25, "Trainer/epoch": 5, "Trainer/steps_train": 23}
+{"Trainer/where": 0.3, "Trainer/epoch": 6, "Trainer/steps_train": 24}
+{"Trainer/where": 0.35, "Trainer/epoch": 7, "Trainer/steps_train": 25}
+{"Trainer/where": 0.4, "Trainer/epoch": 8, "Trainer/steps_train": 26}
+{"Trainer/where": 0.45, "Trainer/epoch": 9, "Trainer/steps_train": 27}
+{"Trainer/where": 0.5, "Trainer/epoch": 10, "Trainer/steps_train": 28}
+{"Trainer/where": 0.55, "Trainer/epoch": 11, "Trainer/steps_train": 29}
+{"Trainer/where": 0.6, "Trainer/epoch": 12, "Trainer/steps_train": 30}
